@@ -1,0 +1,10 @@
+yu,32
+qwertuiop,31
+yu,30
+hju,23
+dftyu,22
+k,21
+hjk,14
+sdfghj,11
+hu,11
+Player,11
